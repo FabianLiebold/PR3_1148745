@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="de">
+    <head>
+        <meta charset="UTF-8">
+        <title> Smoke and Flame - BBQ Menü</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+
+        <header>
+            <h1> Smoke and Flame </h1>
+            <p>Authentic American BBQ by Hendrik Dixon</p>
+        </header>
+
+        <main>
+            
+            <section>
+                <h2>Unsere drei Mittagsmenüs</h2>
+
+                <div class="menu-grid">
+                    <article class="menu">
+                        <h3>Menü A - Texas</h3>
+                        <p><strong>A1 Vorspeise:</strong> Jalapeno Poppers mit Frischkäse</p>
+                        <p><strong>A2 Suppe:</strong> Rauchige Kürbis-Chili-Suppe</p>
+                        <p><strong>A3 Hauptgang:</strong> Beef Brisket mit Coleslaw und Cornbread</p>
+                        <p><strong>A4 Dessert:</strong> Pecan Pie</p>
+                    </article>
+                    <article class="menu">
+                        <h3>Menü B - Carolina</h3>
+                        <p><strong>B1 Vorspeise:</strong> Cornbread mit Honig-Butter</p>
+                        <p><strong>B2 Suppe:</strong> Maissuppe mit geräuchertem Speck</p>
+                        <p><strong>B3 Hauptgang:</strong> Pulled Pork Sandwich mit Senfsauce</p>
+                        <p><strong>B4 Dessert:</strong> Peach Cobbler</p>
+                    </article>
+                    <article class="menu">
+                        <h3>Menü C - Memphis</h3>
+                        <p><strong>C1 Vorspeise:</strong> BBQ Chicken Wings mit Dry Rub</p>
+                        <p><strong>C2 Suppe:</strong> Baked-Bean-Süppchen mit Speck</p>
+                        <p><strong>C3 Hauptgang:</strong> Spare Ribs mit Dry Rub und Krautsalat</p>
+                        <p><strong>C4 Dessert:</strong> Banana Pudding</p>
+                    </article>
+                </div>
+            </section>
+
+            <section>
+                <h2>Ihre Anmeldung zum Menü</h2>
+                <p>Felder mit * sind Pflichtfelder.</p>
+
+                <form action="mailto:Hendrik@DixonBBQ.com?subject=Anmeldung%20BBQ%20Men%C3%BC" method="post" enctype="text/plain">
+
+                <label for="vorname">Vorname *</label>
+                <input type="text" id="vorname" name="Vorname" required>
+
+                <label for="nachname">Nachname *</label>
+                <input type="text" id="nachname" name="Nachname" required>
+
+                <fieldset>
+                    <legend>Menüwahl *</legend>
+                    <input type="radio" id="menu-a" name="Menuewahl" value="Menü A - Texas" required>
+                    <label for="menu-a">Menü A - Texas</label><br>
+                    <input type="radio" id="menu-b" name="Menuewahl" value="Menü B - Carolina" required>
+                    <label for="menu-b">Menü B - Carolina</label><br>
+                    <input type="radio" id="menu-c" name="Menuewahl" value="Menü C - Memphis" required>
+                    <label for="menu-c">Menü C - Memphis</label><br>
+                    <input type="radio" id="menu-keines" name="Menuewahl" value="Keines der Menüs" required>
+                    <label for="menu-keines">Keines der Menüs</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Ernährungsbesonderheiten / Unverträglichkeiten</legend>
+                    <input type="checkbox" id="diet-vegetarisch" name="Unvertraeglichkeiten" value="Vegetarisch">
+                    <label for="diet-vegetarisch">Vegetarisch</label><br>
+                    <input type="checkbox" id="diet-vegan" name="Unvertraeglichkeiten" value="Vegan">
+                    <label for="diet-vegan">Vegan</label><br>
+                    <input type="checkbox" id="diet-glutenfrei" name="Unvertraeglichkeiten" value="Glutenfrei">
+                    <label for="diet-glutenfrei">Glutenfrei</label><br>
+                    <input type="checkbox" id="diet-laktose" name="Unvertraeglichkeiten" value="Laktoseintoleranz">
+                    <label for="diet-laktose">Laktoseintoleranz</label><br>
+                    <input type="checkbox" id="diet-nuss" name="Unvertraeglichkeiten" value="Nussallergie">
+                    <label for="diet-nuss">Nussallergie</label><br>
+                    <input type="checkbox" id="diet-halal" name="Unvertraeglichkeiten" value="Halal">
+                    <label for="diet-halal">Halal</label>
+                </fieldset>
+
+                <label for="weitere-unvertraeglichkeiten">Weitere Unverträglichkeiten / Besonderheiten</label>
+                <textarea id="weitere-unvertraeglichkeiten" name="WeitereUnvertraeglichkeiten" rows="3"></textarea>
+
+                <label for="allgemeine-mitteilung">Allgemeine Mitteilung</label>
+                <textarea id="allgemeine-mitteilung" name="AllgemeineMitteilung" rows="3"></textarea>
+
+                <button type="submit">Anmeldung per E-Mail abschicken</button>
+
+                </form>
+            </section>
+
+        </main>
+
+        <footer>
+            <p>Smoke and Flame by Hendrik Dixon Copyright 2026 </p>
+        </footer>
+
+    </body>
+</html>
